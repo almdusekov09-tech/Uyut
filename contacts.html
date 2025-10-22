@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Контакты — Кафе "Уют"</title>
+<link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+<header class="site-header">
+<div class="container header-inner">
+<a href="index.html" class="logo">Кафе "Уют"</a>
+<button class="nav-toggle" aria-label="Открыть меню">☰</button>
+<nav class="nav">
+<a href="index.html">Главная</a>
+<a href="about.html">О нас</a>
+<a href="menu.html">Меню</a>
+<a href="contacts.html">Контакты</a>
+</nav>
+</div>
+</header>
+
+
+<main class="container">
+<h1>Контакты</h1>
+<p>Адрес: г. Петропавловск, ул. Уют, 10</p>
+<p>Телефон: +7 (XXX) XXX-XXXX</p>
+
+
+<h2>Форма обратной связи</h2>
+<form id="contact-form" novalidate>
+<label>Имя
+<input type="text" name="name" required minlength="2">
+</label>
+<label>Электронная почта
+<input type="email" name="email" required>
+</label>
+<label>Сообщение
+<textarea name="message" rows="5" required></textarea>
+</label>
+<button type="submit" class="btn">Отправить</button>
+<p id="form-status" aria-live="polite"></p>
+</form>
+</main>
+
+
+<footer class="site-footer">
+<div class="container">
+<p>© 2025 Кафе "Уют"</p>
+</div>
+</footer>
+
+
+<script src="js/scripts.js"></script>
+</body>
+</html>
